@@ -260,7 +260,7 @@
         description: Manage indexers for all media applications
 
     - Cleanuparr:
-        icon: cleanuparr.svg
+        icon: cleanuparr.png
         href: http://192.168.20.20:11011/
         siteMonitor: http://192.168.20.20:11011/
         description: Remove stuck and failed downloads automatically
