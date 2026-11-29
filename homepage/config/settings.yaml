@@ -26,3 +26,15 @@ quicklaunch:
   showSearchSuggestions: true
   hideVisitURL: true
   provider: google # google, duckduckgo, bing, baidu, brave or custom
+
+layout:
+  infrastructure:
+    tab: Home
+  Storage:
+    tab: Home
+  Media:
+    tab: Home
+  Music:
+    tab: Home
+  Media Stack:
+    tab: Media

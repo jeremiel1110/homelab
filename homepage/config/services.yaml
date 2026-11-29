@@ -213,3 +213,67 @@
             href: http://192.168.10.15:8000
             siteMonitor: http://192.168.10.15:8000
             description: A self-hosted web application for managing and visualizing home lab infrastructure
+
+
+
+- Media Stack:
+    - Jellyfin:
+        icon: jellyfin.svg
+        href: http://192.168.20.20:8096/
+        siteMonitor: http://192.168.20.20:8096/
+        description: Stream movies, TV series, music and other media
+
+    - Jellystat:
+        icon: jellystat.svg
+        href: http://192.168.20.20:3000/
+        siteMonitor: http://192.168.20.20:3000/
+        description: Statistics for Jellyfin
+
+    - Seerr:
+        icon: seerr.svg
+        href: http://192.168.20.20:5055/
+        siteMonitor: http://192.168.20.20:5055/
+        description: Request movies and TV series
+
+    - Radarr:
+        icon: radarr.svg
+        href: http://192.168.20.20:7878/
+        siteMonitor: http://192.168.20.20:7878/
+        description: Find, download and organize movies automatically
+
+    - Sonarr:
+        icon: sonarr.svg
+        href: http://192.168.20.20:8989/
+        siteMonitor: http://192.168.20.20:8989/
+        description: Find, download and organize TV series automatically
+
+    - Bazarr:
+        icon: bazarr.svg
+        href: http://192.168.20.20:6767/
+        siteMonitor: http://192.168.20.20:6767/
+        description: Find and manage subtitles automatically
+
+    - Prowlarr:
+        icon: prowlarr.svg
+        href: http://192.168.20.20:9696/
+        siteMonitor: http://192.168.20.20:9696/
+        description: Manage indexers for all media applications
+
+    - Cleanuparr:
+        icon: cleanuparr.svg
+        href: http://192.168.20.20:11011/
+        siteMonitor: http://192.168.20.20:11011/
+        description: Remove stuck and failed downloads automatically
+
+    - Downloads:
+        - qBittorrent:
+            icon: qbittorrent.svg
+            href: http://192.168.20.20:8080/
+            siteMonitor: http://192.168.20.20:8080/
+            description: Manage BitTorrent downloads
+
+        - slskd:
+            icon: slskd.svg
+            href: http://192.168.10.10:30336/
+            siteMonitor: http://192.168.10.10:30336/
+            description: Search and download music through Soulseek
