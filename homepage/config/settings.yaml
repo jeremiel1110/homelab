@@ -38,8 +38,5 @@ layout:
     tab: Home
   Media Stack:
     tab: Media
-    style: row
-    columns: 4
-    Downloads:
-      style: row
-      columns: 2
+  Downloads:
+    tab: Media

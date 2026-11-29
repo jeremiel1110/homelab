@@ -265,15 +265,15 @@
         siteMonitor: http://192.168.20.20:11011/
         description: Remove stuck and failed downloads automatically
 
-    - Downloads:
-        - qBittorrent:
-            icon: qbittorrent.svg
-            href: http://192.168.20.20:8080/
-            siteMonitor: http://192.168.20.20:8080/
-            description: Manage BitTorrent downloads
+- Downloads:
+    - qBittorrent:
+        icon: qbittorrent.svg
+        href: http://192.168.20.20:8080/
+        siteMonitor: http://192.168.20.20:8080/
+        description: Manage BitTorrent downloads
 
-        - slskd:
-            icon: slskd.svg
-            href: http://192.168.10.10:30336/
-            siteMonitor: http://192.168.10.10:30336/
-            description: Search and download music through Soulseek
+    - slskd:
+        icon: slskd.svg
+        href: http://192.168.10.10:30336/
+        siteMonitor: http://192.168.10.10:30336/
+        description: Search and download music through Soulseek
