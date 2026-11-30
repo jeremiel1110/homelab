@@ -219,7 +219,7 @@
 - Media Stack:
     - Jellyfin:
         icon: jellyfin.svg
-        href: http://192.168.20.20:8096/
+        href: https://jellyfin.bencoil.com/
         siteMonitor: http://192.168.20.20:8096/
         description: Stream movies, TV series, music and other media
 
