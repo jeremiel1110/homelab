@@ -101,7 +101,7 @@
 
         - slskd:
             icon: slskd.svg
-            href: http://192.168.10.10:30336/
+            href: https://slskd.bencoil.com/
             siteMonitor: http://192.168.10.10:30336/
             description: Search and download music through Soulseek
 
@@ -159,7 +159,7 @@
 - Music:
     - Navidrome:
         icon: navidrome.svg
-        href: http://192.168.10.10:30043/
+        href: https://navidrome.bencoil.com/
         siteMonitor: http://192.168.10.10:30043/
         description: Stream and manage the music library
 
@@ -225,55 +225,55 @@
 
     - Jellystat:
         icon: jellystat.svg
-        href: http://192.168.20.20:3000/
+        href: https://jellystat.bencoil.com/
         siteMonitor: http://192.168.20.20:3000/
         description: Statistics for Jellyfin
 
     - Seerr:
         icon: seerr.svg
-        href: http://192.168.20.20:5055/
+        href: https://seerr.bencoil.com/
         siteMonitor: http://192.168.20.20:5055/
         description: Request movies and TV series
 
     - Radarr:
         icon: radarr.svg
-        href: http://192.168.20.20:7878/
+        href: https://radarr.bencoil.com/
         siteMonitor: http://192.168.20.20:7878/
         description: Find, download and organize movies automatically
 
     - Sonarr:
         icon: sonarr.svg
-        href: http://192.168.20.20:8989/
+        href: https://sonarr.bencoil.com/
         siteMonitor: http://192.168.20.20:8989/
         description: Find, download and organize TV series automatically
 
     - Bazarr:
         icon: bazarr.svg
-        href: http://192.168.20.20:6767/
+        href: https://bazarr.bencoil.com/
         siteMonitor: http://192.168.20.20:6767/
         description: Find and manage subtitles automatically
 
     - Prowlarr:
         icon: prowlarr.svg
-        href: http://192.168.20.20:9696/
+        href: https://prowlarr.bencoil.com/
         siteMonitor: http://192.168.20.20:9696/
         description: Manage indexers for all media applications
 
     - Cleanuparr:
         icon: cleanuparr.png
-        href: http://192.168.20.20:11011/
+        href: https://cleanuparr.bencoil.com/
         siteMonitor: http://192.168.20.20:11011/
         description: Remove stuck and failed downloads automatically
 
 - Downloads:
     - qBittorrent:
         icon: qbittorrent.svg
-        href: http://192.168.20.20:8080/
+        href: https://qbittorrent.bencoil.com/
         siteMonitor: http://192.168.20.20:8080/
         description: Manage BitTorrent downloads
 
     - slskd:
         icon: slskd.svg
-        href: http://192.168.10.10:30336/
+        href: https://slskd.bencoil.com/
         siteMonitor: http://192.168.10.10:30336/
         description: Search and download music through Soulseek
